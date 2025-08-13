@@ -1,0 +1,23 @@
+{
+  "packages": [
+    {
+      "name": "myhardware",
+      "maintainer": "Your Name",
+      "websiteURL": "https://github.com/username/myhardware",
+      "email": "you@example.com",
+      "platforms": [
+        {
+          "name": "My Hardware",
+          "architecture": "avr",
+          "version": "1.0.0",
+          "category": "Contributed",
+          "url": "https://github.com/username/myhardware/releases/download/v1.0.0/myhardware-1.0.0.zip",
+          "archiveFileName": "myhardware-1.0.0.zip",
+          "size": 0,
+          "checksum": "SHA-256:TO_BE_FILLED"
+        }
+      ],
+      "tools": []
+    }
+  ]
+}

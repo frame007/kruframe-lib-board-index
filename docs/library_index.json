@@ -1,0 +1,21 @@
+{
+  "libraries": [
+    {
+      "name": "MyLibrary",
+      "version": "1.0.0",
+      "author": "Your Name",
+      "maintainer": "Your Name <you@example.com>",
+      "sentence": "Library for doing something",
+      "paragraph": "This library allows you to control XYZ easily.",
+      "category": "Other",
+      "url": "https://github.com/username/MyLibrary",
+      "architectures": [
+        "*"
+      ],
+      "archiveFileName": "MyLibrary-1.0.0.zip",
+      "downloadUrl": "https://github.com/username/MyLibrary/releases/download/v1.0.0/MyLibrary-1.0.0.zip",
+      "size": 0,
+      "checksum": "SHA-256:TO_BE_FILLED"
+    }
+  ]
+}

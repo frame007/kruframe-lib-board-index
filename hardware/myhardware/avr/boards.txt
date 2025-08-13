@@ -1,0 +1,1 @@
+myboard.name=My AVR Board
